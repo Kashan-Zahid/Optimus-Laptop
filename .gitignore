@@ -1,0 +1,5 @@
+.history/
+*.kicad_prl
+*.bak
+*~
+.DS_Store
